@@ -1,728 +1,728 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BETHEL CEMETERY ASSOCIATION | Historic Preservation & Grounds Stewardship</title>
-    <meta name="description" content="BETHEL CEMETERY ASSOCIATION (EIN: 81-0530964) is a dedicated nonprofit cemetery association committed to the dignified maintenance, historic preservation, and perpetual care of cemetery grounds in Kalispell, Montana. Official domain: bethelcemeteryassociation.store.">
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-    
-    <!-- Global site tag (gtag.js) - Google Ads -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18225770213"></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'AW-18225770213');
-    </script>
-    <!-- Google Ads Conversion Snippet -->
-    <script>
-      function gtag_report_conversion(url) {
-        var callback = function () {
-          if (typeof(url) != 'undefined') {
-            window.location = url;
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BETHEL CEMETERY ASSOCIATION | bethelcemeteryassociation.store — Historic Cemetery Preservation in Kalispell, MT</title>
+  <meta name="description" content="Official website of BETHEL CEMETERY ASSOCIATION (Federal EIN: 81-0530964), a Kalispell, Montana 501(c)(13)/nonprofit cemetery association dedicated to dignified groundskeeping, historic preservation, and burial record stewardship." />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Plus Jakarta Sans & Space Grotesk -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Plus Jakarta Sans', 'system-ui', 'sans-serif'],
+            display: ['Space Grotesk', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            pine: {
+              950: '#0A1612',
+              900: '#12261F',
+              800: '#1B3A30',
+              700: '#275244',
+            },
+            sage: {
+              700: '#2F6F5E',
+              600: '#3B8A75',
+              500: '#4FA38D',
+              400: '#78BDA9',
+              100: '#E2F1EC',
+              50: '#F2F8F6',
+            },
+            brass: {
+              600: '#9A6B22',
+              500: '#B8822E',
+              400: '#D4A14E',
+              100: '#FBF2E1',
+              50: '#FDF9F2',
+            },
+            stonewarm: {
+              300: '#CFCBC2',
+              200: '#E3DFD7',
+              100: '#F1EEE8',
+              50: '#F9F8F5',
+            },
+            ink: {
+              900: '#141D1A',
+              700: '#34443E',
+              600: '#51635C',
+            }
           }
-        };
-        gtag('event', 'conversion', {
-            'send_to': 'AW-18225770213/5BZ0CPSugP0cEOXd3PJD',
-            'value': 1.0,
-            'currency': 'USD',
-            'event_callback': callback
-        });
-        return false;
+        }
       }
-    </script>
-    <style>
-        :root {
-            --primary: #1e3a8a;
-            --primary-accent: #2563eb;
-            --blue-light: #eff6ff;
-            --secondary: #0f172a;
-            --accent-gold: #d97706;
-            --light-bg: #f8fafc;
-            --card-bg: #ffffff;
-            --text-main: #334155;
-            --text-dark: #0f172a;
-            --text-muted: #64748b;
-            --border: #e2e8f0;
-            --shadow-sm: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
-            --shadow-lg: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
-            --radius: 16px;
-            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-        }
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-        html {
-            scroll-behavior: smooth;
-        }
-        body {
-            font-family: 'Outfit', sans-serif;
-            color: var(--text-main);
-            background-color: #ffffff;
-            line-height: 1.7;
-        }
-        h1, h2, h3, h4 {
-            font-family: 'Space Grotesk', sans-serif;
-            color: var(--text-dark);
-            letter-spacing: -0.02em;
-        }
-        /* Top Navigation Bar */
-        header {
-            background: #ffffff;
-            border-bottom: 1px solid var(--border);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-        .nav-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1.2rem 5%;
-            max-width: 1300px;
-            margin: 0 auto;
-        }
-        .logo {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: var(--text-dark);
-            text-decoration: none;
-        }
-        .logo-badge {
-            width: 40px;
-            height: 40px;
-            min-width: 40px;
-            background: linear-gradient(135deg, var(--primary), var(--primary-accent));
-            color: white;
-            border-radius: 10px;
-            display: grid;
-            place-items: center;
-            font-weight: 700;
-            font-size: 1.1rem;
-        }
-        .nav-links {
-            display: flex;
-            gap: 2rem;
-            list-style: none;
-            align-items: center;
-        }
-        .nav-links a {
-            text-decoration: none;
-            color: var(--text-main);
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: var(--transition);
-            cursor: pointer;
-        }
-        .nav-links a:hover {
-            color: var(--primary-accent);
-        }
+    };
+  </script>
 
-        /* Hero Header Section */
-        .hero-main {
-            padding: 4.5rem 5% 3.5rem;
-            text-align: center;
-            max-width: 900px;
-            margin: 0 auto;
-        }
-        .hero-main h1 {
-            font-size: 3rem;
-            line-height: 1.2;
-            margin-bottom: 1.5rem;
-            color: var(--text-dark);
-            font-weight: 700;
-        }
-        .hero-main p {
-            font-size: 1.1rem;
-            color: var(--text-muted);
-            line-height: 1.7;
-        }
-
-        /* Blue Mid Banner Section */
-        .blue-banner {
-            background-color: var(--primary-accent);
-            color: #ffffff;
-            padding: 5rem 5%;
-            text-align: center;
-        }
-        .blue-banner-container {
-            max-width: 850px;
-            margin: 0 auto;
-        }
-        .blue-banner h2 {
-            color: #ffffff;
-            font-size: 2.4rem;
-            margin-bottom: 1.8rem;
-            font-weight: 700;
-        }
-        .blue-banner p {
-            font-size: 1.05rem;
-            line-height: 1.8;
-            color: rgba(255, 255, 255, 0.95);
-        }
-
-        /* Content / Image Row Section */
-        .content-section {
-            padding: 5rem 5%;
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            align-items: center;
-        }
-        .content-image img {
-            width: 100%;
-            height: 350px;
-            object-fit: cover;
-            border-radius: 8px;
-            box-shadow: var(--shadow-sm);
-        }
-        .content-text h3 {
-            font-size: 1.8rem;
-            margin-bottom: 1.2rem;
-            color: var(--text-dark);
-        }
-        .content-text p {
-            color: var(--text-muted);
-            font-size: 1rem;
-            line-height: 1.8;
-            margin-bottom: 1rem;
-        }
-
-        /* Dark Bottom Banner Section */
-        .dark-banner {
-            background-color: var(--secondary);
-            color: #cbd5e1;
-            padding: 5rem 5%;
-            text-align: center;
-        }
-        .dark-banner-container {
-            max-width: 850px;
-            margin: 0 auto;
-        }
-        .dark-banner h2 {
-            color: #ffffff;
-            font-size: 2.2rem;
-            margin-bottom: 1.5rem;
-        }
-        .dark-banner p {
-            font-size: 1rem;
-            line-height: 1.8;
-            color: #94a3b8;
-            margin-bottom: 1.5rem;
-        }
-        .action-prompt {
-            font-size: 0.9rem;
-            color: #cbd5e1;
-            background: rgba(255, 255, 255, 0.05);
-            padding: 1.2rem;
-            border-radius: 8px;
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            display: inline-block;
-            margin-top: 1rem;
-        }
-        .action-prompt a {
-            color: #60a5fa;
-            text-decoration: none;
-        }
-
-        /* Full About Section Expanded */
-        .about-expanded-section {
-            padding: 5rem 5%;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-        .about-expanded-section h2 {
-            font-size: 2.4rem;
-            text-align: center;
-            margin-bottom: 2rem;
-        }
-        .about-expanded-section p {
-            font-size: 1.05rem;
-            color: var(--text-main);
-            margin-bottom: 1.5rem;
-            line-height: 1.8;
-        }
-        .about-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 2rem;
-            margin-top: 3rem;
-        }
-        .about-card {
-            background: var(--light-bg);
-            padding: 2rem;
-            border-radius: var(--radius);
-            border: 1px solid var(--border);
-        }
-        .about-card h4 {
-            color: var(--primary-accent);
-            font-size: 1.25rem;
-            margin-bottom: 0.8rem;
-        }
-        .about-card p {
-            font-size: 0.95rem;
-            color: var(--text-muted);
-            margin-bottom: 0;
-        }
-
-        /* Footer Section */
-        footer {
-            background: #ffffff;
-            color: var(--text-main);
-            padding: 5rem 5% 2rem;
-            border-top: 1px solid var(--border);
-        }
-        .footer-layout {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            margin-bottom: 3rem;
-        }
-        .footer-col h4 {
-            color: var(--text-dark);
-            font-size: 1.1rem;
-            margin-bottom: 1.5rem;
-        }
-        .footer-col ul {
-            list-style: none;
-        }
-        .footer-col ul li {
-            margin-bottom: 0.9rem;
-        }
-        .footer-col ul li a {
-            color: var(--text-muted);
-            text-decoration: none;
-            transition: var(--transition);
-            cursor: pointer;
-            font-size: 0.95rem;
-        }
-        .footer-col ul li a:hover {
-            color: var(--primary-accent);
-        }
-        .org-details-list li {
-            margin-bottom: 0.7rem;
-            color: var(--text-muted);
-            font-size: 0.95rem;
-        }
-        .org-details-list a {
-            color: var(--primary-accent);
-            text-decoration: none;
-        }
-        .footer-bottom-copy {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding-top: 2rem;
-            border-top: 1px solid var(--border);
-            text-align: center;
-            font-size: 0.85rem;
-            color: var(--text-muted);
-        }
-
-        /* Contact Page Section */
-        .section {
-            padding: 5rem 5%;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-        .contact-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-        }
-        .contact-box {
-            background: #ffffff;
-            padding: 2.5rem;
-            border-radius: var(--radius);
-            border: 1px solid var(--border);
-            box-shadow: var(--shadow-sm);
-        }
-        .contact-box h3 {
-            margin-bottom: 1.5rem;
-            font-size: 1.5rem;
-        }
-        .contact-detail {
-            margin-bottom: 1.2rem;
-            display: flex;
-            flex-direction: column;
-        }
-        .contact-detail span {
-            font-size: 0.85rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            color: var(--text-muted);
-            font-weight: 600;
-        }
-        .contact-detail strong, .contact-detail a {
-            font-size: 1.1rem;
-            color: var(--text-dark);
-            text-decoration: none;
-        }
-        .contact-form {
-            display: flex;
-            flex-direction: column;
-            gap: 1.2rem;
-        }
-        .form-group input, .form-group textarea {
-            width: 100%;
-            padding: 1rem;
-            border: 1px solid var(--border);
-            border-radius: 8px;
-            font-family: inherit;
-            font-size: 1rem;
-        }
-        .btn-primary {
-            background: var(--primary-accent);
-            color: #ffffff;
-            padding: 0.8rem 1.6rem;
-            border-radius: 50px;
-            font-weight: 600;
-            border: none;
-            cursor: pointer;
-            transition: var(--transition);
-        }
-        .btn-primary:hover {
-            background: var(--primary);
-        }
-
-        /* Modals */
-        .modal-page {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(15, 23, 42, 0.85);
-            backdrop-filter: blur(8px);
-            z-index: 2000;
-            overflow-y: auto;
-            padding: 3rem 1rem;
-        }
-        .modal-content {
-            background: #ffffff;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 3.5rem;
-            border-radius: var(--radius);
-            box-shadow: var(--shadow-lg);
-            position: relative;
-        }
-        .modal-close {
-            position: absolute;
-            top: 25px;
-            right: 25px;
-            background: var(--light-bg);
-            border: 1px solid var(--border);
-            width: 40px;
-            height: 40px;
-            border-radius: 50%;
-            font-size: 1.2rem;
-            cursor: pointer;
-            display: grid;
-            place-items: center;
-        }
-        .policy-meta {
-            font-size: 0.9rem;
-            color: var(--text-muted);
-            margin-bottom: 2rem;
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 1rem;
-        }
-        .policy-content h3 {
-            font-size: 1.3rem;
-            margin: 1.8rem 0 0.8rem;
-        }
-        .policy-content p, .policy-content ul {
-            margin-bottom: 1rem;
-        }
-        .policy-content ul {
-            padding-left: 1.5rem;
-        }
-
-        @media (max-width: 900px) {
-            .content-section, .contact-grid, .footer-layout, .about-grid {
-                grid-template-columns: 1fr;
-            }
-            .nav-links {
-                display: none;
-            }
-        }
-    </style>
+  <style>
+    .page-view {
+      display: none;
+      animation: viewIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    .page-view.active {
+      display: block;
+    }
+    @keyframes viewIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .meadow-grid {
+      background-image:
+        radial-gradient(circle at 86% 18%, rgba(59, 138, 117, 0.11) 0%, transparent 45%),
+        radial-gradient(circle at 12% 82%, rgba(184, 130, 46, 0.08) 0%, transparent 45%),
+        linear-gradient(to right, rgba(20, 29, 26, 0.03) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(20, 29, 26, 0.03) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 40px 40px, 40px 40px;
+    }
+  </style>
 </head>
-<body>
+<body class="bg-stonewarm-50 text-ink-900 font-sans antialiased flex flex-col min-h-screen selection:bg-sage-100 selection:text-pine-900">
 
-    <!-- Header Navigation -->
-    <header>
-        <div class="nav-container">
-            <a href="#" class="logo">
-                <div class="logo-badge">B</div>
-                BETHEL CEMETERY ASSOCIATION
-            </a>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About Us</a></li>
-                <li><a href="#contact">Contact Us</a></li>
-            </ul>
+  <!-- Top Official Verification Bar -->
+  <div class="bg-pine-950 text-stonewarm-100 text-xs py-2.5 px-4 border-b border-pine-800">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1.5 text-center sm:text-left">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+        <span class="inline-flex items-center gap-2 font-bold tracking-wider text-white uppercase">
+          <span class="w-2 h-2 rounded-full bg-sage-400"></span>
+          BETHEL CEMETERY ASSOCIATION
+        </span>
+        <span class="hidden md:inline text-pine-700">•</span>
+        <span class="text-slate-300">Nonprofit Cemetery Association • Federal EIN: <strong class="text-brass-400 font-mono">81-0530964</strong></span>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-x-4 gap-y-1">
+        <a href="mailto:query@carrabellecares.store" class="text-brass-400 hover:text-white underline decoration-sage-500 underline-offset-2 transition">
+          query@carrabellecares.store
+        </a>
+        <span class="hidden lg:inline text-slate-300">1595 LARKIN LN, KALISPELL MT 59901</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-40 bg-stonewarm-50/95 backdrop-blur-md border-b border-stonewarm-200 shadow-xs">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Custom Memorial Arch & Pine Emblem -->
+        <a href="#home" data-route="home" class="nav-link flex items-center gap-3.5 group focus:outline-none">
+          <div class="w-11 h-11 rounded-2xl bg-pine-900 border border-sage-500/40 group-hover:border-brass-400 transition-colors flex items-center justify-center text-sage-400 shadow-sm shrink-0">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 21V11a7 7 0 0114 0v10" />
+              <path d="M3 21h18" />
+              <path d="M12 8v7M9 11h6" stroke="#D4A14E" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-display font-bold text-base sm:text-lg lg:text-xl tracking-tight text-pine-900 leading-none">
+              BETHEL CEMETERY ASSOCIATION
+            </span>
+            <span class="font-semibold text-[10px] tracking-[0.2em] text-sage-700 uppercase mt-1">
+              Kalispell, MT • bethelcemeteryassociation.store
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-1 lg:gap-1.5" aria-label="Primary Navigation">
+          <a href="#home" data-route="home" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">Home</a>
+          <a href="#about" data-route="about" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">About Us</a>
+          <a href="#contact" data-route="contact" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">Contact Us</a>
+          <a href="#privacy" data-route="privacy" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">Privacy Policy</a>
+          <a href="#terms" data-route="terms" class="nav-link px-3.5 py-2 rounded-xl text-sm font-semibold transition-all">Terms of Use</a>
+        </nav>
+
+        <!-- Desktop CTA -->
+        <div class="hidden lg:flex items-center">
+          <a href="#contact" data-route="contact" class="nav-link inline-flex items-center gap-2 bg-pine-900 hover:bg-pine-800 text-white border border-sage-500/40 text-xs uppercase tracking-wider font-bold px-4 py-2.5 rounded-xl shadow-sm transition-all">
+            <span>Inquiries & Records</span>
+            <svg class="w-3.5 h-3.5 text-brass-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
         </div>
-    </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero-main">
-        <h1>Honoring Heritage, Preserving Memory & Caring for Our Grounds</h1>
-        <p>Welcome to the official home of BETHEL CEMETERY ASSOCIATION. We are a dedicated nonprofit cemetery association committed to the dignified stewardship, historic preservation, and perpetual care of sacred resting grounds in Kalispell, Montana, serving families and preserving local heritage for generations.</p>
-    </section>
-
-    <!-- Blue Mid Banner Section -->
-    <section class="blue-banner">
-        <div class="blue-banner-container">
-            <h2>Our Enduring Dedication to Respectful Stewardship and Perpetual Care</h2>
-            <p>At BETHEL CEMETERY ASSOCIATION, we believe that honoring those who came before us is a vital community responsibility. Operating from 1595 LARKIN LN, KALISPELL, MT 59901, our association serves as the dedicated caretaker of peaceful memorial grounds, ensuring that every grave, monument, and pathway is maintained with dignity, compassion, and respect. We recognize that preserving these sacred spaces offers solace to families and safeguards our region's cherished history.</p>
-        </div>
-    </section>
-
-    <!-- Image & Text Section -->
-    <section class="content-section">
-        <div class="content-image">
-            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=600&h=400&q=80" alt="Peaceful Memorial Grounds and Natural Landscape">
-        </div>
-        <div class="content-text">
-            <h3>Maintaining Dignified Grounds & Supporting Families</h3>
-            <p>Thoughtful groundskeeping and accurate historical recordkeeping are essential to the long-term preservation of our cemetery. BETHEL CEMETERY ASSOCIATION works closely with local families, community volunteers, and regional caretakers to maintain serene landscaping, preserve historic markers, and assist with interment and memorial inquiries.</p>
-            <p>Whether we are coordinating seasonal grounds maintenance, updating burial archives, or providing compassionate guidance to visiting families, our focus remains firmly on honoring every legacy with grace and permanence.</p>
-        </div>
-    </section>
-
-    <!-- Full Detailed About Us Section -->
-    <section id="about" class="about-expanded-section">
-        <h2>About BETHEL CEMETERY ASSOCIATION</h2>
-        <p>Established to provide dignified stewardship, perpetual grounds care, and historic preservation, <strong>BETHEL CEMETERY ASSOCIATION</strong> operates as a registered non-profit organization under federal guidelines (EIN: 81-0530964). Based at 1595 LARKIN LN, KALISPELL, MT 59901, our association ensures the respectful upkeep and long-term sustainability of our cemetery grounds.</p>
-        
-        <p>Our responsibilities focus on grounds maintenance, plot administration, historical record preservation, and supporting community memorial traditions. We believe that serving families during times of remembrance requires unwavering integrity, transparent financial stewardship, and a compassionate approach welcoming all visitors.</p>
-
-        <div class="about-grid">
-            <div class="about-card">
-                <h4>Our Mission</h4>
-                <p>To maintain peaceful, dignified memorial grounds, preserve historical burial records, and honor local heritage through dedicated perpetual care in Kalispell, Montana.</p>
-            </div>
-            <div class="about-card">
-                <h4>Our Vision</h4>
-                <p>A serene and well-preserved resting place where generations of families can gather in remembrance, supported by enduring community stewardship.</p>
-            </div>
-            <div class="about-card">
-                <h4>Core Principles</h4>
-                <p>Uncompromising respect, complete fiscal transparency, diligent historical preservation, and compassionate service to every family and visitor.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Dark Bottom Banner Section -->
-    <section class="dark-banner">
-        <div class="dark-banner-container">
-            <h2>Supporting Perpetual Care & Preservation</h2>
-            <p>Community support and volunteer dedication sustain the beauty and permanence of our grounds. Whether you are inquiring about burial plots, seeking historical records, or wishing to contribute to our perpetual care fund, BETHEL CEMETERY ASSOCIATION is here to assist you.</p>
-            <div class="action-prompt">
-                <strong>Action Prompt:</strong> Reach out to our administrative team at <a href="mailto:query@bethelcemeteryassociation.store">query@bethelcemeteryassociation.store</a> to inquire about plot availability, request historical records, or support our grounds preservation efforts.
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section">
-        <div style="text-align: center; margin-bottom: 4rem;">
-            <h2>Contact BETHEL CEMETERY ASSOCIATION</h2>
-            <p style="color: var(--text-muted);">Reach out to our administrative team for grounds inquiries, record requests, or organizational verification.</p>
-        </div>
-        <div class="contact-grid">
-            <div class="contact-box">
-                <h3>Contact Information</h3>
-                <div class="contact-detail">
-                    <span>Legal Entity Name</span>
-                    <strong>BETHEL CEMETERY ASSOCIATION</strong>
-                </div>
-                <div class="contact-detail">
-                    <span>Federal Tax ID (EIN)</span>
-                    <strong>81-0530964</strong>
-                </div>
-                <div class="contact-detail">
-                    <span>Official Email Address</span>
-                    <a href="mailto:query@bethelcemeteryassociation.store">query@bethelcemeteryassociation.store</a>
-                </div>
-                <div class="contact-detail">
-                    <span>Official Domain</span>
-                    <a href="https://bethelcemeteryassociation.store">bethelcemeteryassociation.store</a>
-                </div>
-                <div class="contact-detail">
-                    <span>Mailing Address</span>
-                    <strong>1595 LARKIN LN<br>KALISPELL, MT 59901, United States</strong>
-                </div>
-            </div>
-            <div class="contact-box">
-                <h3>Send Us A Message</h3>
-                <form class="contact-form" onsubmit="gtag_report_conversion(); event.preventDefault(); alert('Message sent successfully to query@bethelcemeteryassociation.store!');">
-                    <div class="form-group">
-                        <input type="text" placeholder="Your Full Name" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" placeholder="Your Email Address" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea rows="5" placeholder="How can BETHEL CEMETERY ASSOCIATION assist you?" required></textarea>
-                    </div>
-                    <button type="submit" class="btn-primary">Send Message</button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-layout">
-            <div class="footer-col">
-                <h4>Information</h4>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About Us</a></li>
-                    <li><a href="#contact">Contact Us</a></li>
-                    <li><a onclick="openModal('privacyModal')">Privacy Policy</a></li>
-                    <li><a onclick="openModal('termsModal')">Terms of Use</a></li>
-                    <li><a onclick="openModal('nondiscrimModal')">Nondiscrimination Policy</a></li>
-                </ul>
-            </div>
-            <div class="footer-col">
-                <h4>BETHEL CEMETERY ASSOCIATION</h4>
-                <ul class="org-details-list">
-                    <li><strong>EIN:</strong> 81-0530964</li>
-                    <li><strong>Address:</strong><br>1595 LARKIN LN<br>KALISPELL, MT 59901<br>United States</li>
-                    <li><strong>Email:</strong> <a href="mailto:query@bethelcemeteryassociation.store">query@bethelcemeteryassociation.store</a></li>
-                    <li><strong>Domain:</strong> <code>bethelcemeteryassociation.store</code></li>
-                </ul>
-            </div>
-        </div>
-        <div class="footer-bottom-copy">
-            © 2026 BETHEL CEMETERY ASSOCIATION. All rights reserved. <code>bethelcemeteryassociation.store</code> is an official domain.
-        </div>
-    </footer>
-
-    <!-- POLICY MODALS -->
-    <!-- Full Privacy Policy Modal -->
-    <div id="privacyModal" class="modal-page">
-        <div class="modal-content">
-            <button class="modal-close" onclick="closeModal('privacyModal')">×</button>
-            <h2 style="font-size: 2.2rem; margin-bottom: 0.5rem;">Full Privacy Policy</h2>
-            <div class="policy-meta">
-                <strong>Organization:</strong> BETHEL CEMETERY ASSOCIATION (EIN: 81-0530964) | 
-                <strong>Domain:</strong> bethelcemeteryassociation.store | 
-                <strong>Effective Date:</strong> January 1, 2026
-            </div>
-            <div class="policy-content">
-                <p>BETHEL CEMETERY ASSOCIATION ("we," "our," or "us") operates the official website <code>bethelcemeteryassociation.store</code>. We are deeply committed to protecting the privacy, security, and confidentiality of all visitors, families, donors, and community members who interact with our nonprofit association.</p>
-                
-                <h3>1. Information We Collect</h3>
-                <p>We collect personal information that you voluntarily provide to us when communicating with our team, requesting historical burial records, or submitting inquiries through our website. This includes:</p>
-                <ul>
-                    <li><strong>Contact Details:</strong> Your full name, email address (such as <code>query@bethelcemeteryassociation.store</code>), telephone number, and physical mailing address.</li>
-                    <li><strong>Correspondence Data:</strong> Plot inquiries, genealogy requests, feedback, or documentation submitted via direct email or web contact forms.</li>
-                    <li><strong>Technical Data:</strong> Non-identifying IP addresses, browser types, device specifications, and server access logs collected automatically to safeguard website security and optimize performance.</li>
-                </ul>
-
-                <h3>2. How We Use Your Information</h3>
-                <p>BETHEL CEMETERY ASSOCIATION utilizes collected information strictly for legitimate administrative, historical, and organizational purposes:</p>
-                <ul>
-                    <li>To respond directly to family inquiries, plot administration requests, and community correspondence.</li>
-                    <li>To coordinate grounds maintenance, memorial services, and perpetual care initiatives.</li>
-                    <li>To maintain accurate administrative and historical archives and comply fully with federal and state nonprofit regulatory requirements.</li>
-                </ul>
-
-                <h3>3. Confidentiality and Data Protection</h3>
-                <p>We maintain strict administrative, physical, and technical safeguards. <strong>BETHEL CEMETERY ASSOCIATION does not sell, rent, lease, or trade personal data or donor information to any third parties under any circumstances.</strong> Information is shared solely with trusted service providers bound by strict confidentiality obligations who directly support our digital operations and website infrastructure.</p>
-
-                <h3>4. Policy Updates and Contact Information</h3>
-                <p>We may update this Privacy Policy periodically to reflect organizational improvements or statutory changes. If you have any questions regarding this policy or wish to review, update, or remove your personal data, please contact our administrative team at:</p>
-                <p>
-                    <strong>BETHEL CEMETERY ASSOCIATION</strong><br>
-                    1595 LARKIN LN, KALISPELL, MT 59901, United States<br>
-                    Email: <a href="mailto:query@bethelcemeteryassociation.store">query@bethelcemeteryassociation.store</a>
-                </p>
-            </div>
-        </div>
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center p-2.5 rounded-xl text-pine-900 hover:bg-stonewarm-200/70 focus:outline-none focus:ring-2 focus:ring-pine-900">
+          <span class="sr-only">Toggle navigation menu</span>
+          <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
     </div>
 
-    <!-- Full Terms of Use Modal -->
-    <div id="termsModal" class="modal-page">
-        <div class="modal-content">
-            <button class="modal-close" onclick="closeModal('termsModal')">×</button>
-            <h2 style="font-size: 2.2rem; margin-bottom: 0.5rem;">Full Terms of Use</h2>
-            <div class="policy-meta">
-                <strong>Organization:</strong> BETHEL CEMETERY ASSOCIATION (EIN: 81-0530964) | 
-                <strong>Domain:</strong> bethelcemeteryassociation.store | 
-                <strong>Effective Date:</strong> January 1, 2026
-            </div>
-            <div class="policy-content">
-                <p>Welcome to <code>bethelcemeteryassociation.store</code>. By accessing, browsing, or utilizing this website, you explicitly agree to be bound by these full Terms of Use and all applicable local, state, and federal laws and regulations.</p>
-
-                <h3>1. Non-Profit Status and Purpose</h3>
-                <p>BETHEL CEMETERY ASSOCIATION is a duly registered nonprofit organization operating under Employer Identification Number (EIN) 81-0530964, with our principal office located at 1595 LARKIN LN, KALISPELL, MT 59901. This website is established and operated exclusively for cemetery stewardship, historical preservation, and family support purposes.</p>
-
-                <h3>2. Acceptable Use Policy</h3>
-                <p>Users agree to utilize this website strictly for lawful, non-commercial purposes. You agree not to submit fraudulent inquiries, engage in automated data scraping, attempt unauthorized access to our digital systems, or misuse official contact channels (such as <code>query@bethelcemeteryassociation.store</code>) for unsolicited advertising, harassment, or spam.</p>
-
-                <h3>3. Intellectual Property Rights</h3>
-                <p>All text, graphics, logos, images, design elements, and downloadable content featured on <code>bethelcemeteryassociation.store</code> are the intellectual property of BETHEL CEMETERY ASSOCIATION or its content contributors and are protected by United States and international copyright laws. Unauthorized reproduction, modification, distribution, or republication of any material without express written consent is strictly prohibited.</p>
-
-                <h3>4. Limitation of Liability</h3>
-                <p>BETHEL CEMETERY ASSOCIATION provides the information on this website on an "as is" and "as available" basis without warranties of any kind, either express or implied. The organization shall not be held liable for any direct, indirect, incidental, or consequential damages arising out of or in connection with the use of this website or reliance on its content.</p>
-
-                <h3>5. Contact Information</h3>
-                <p>For any questions or concerns regarding these Terms of Use, please reach out via email at <a href="mailto:query@bethelcemeteryassociation.store">query@bethelcemeteryassociation.store</a> or write to us at 1595 LARKIN LN, KALISPELL, MT 59901.</p>
-            </div>
-        </div>
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden bg-stonewarm-50 border-t border-stonewarm-200 px-4 pt-3 pb-5 space-y-1.5 shadow-lg">
+      <a href="#home" data-route="home" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">Home</a>
+      <a href="#about" data-route="about" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">About Us</a>
+      <a href="#contact" data-route="contact" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">Contact Us</a>
+      <a href="#privacy" data-route="privacy" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">Privacy Policy</a>
+      <a href="#terms" data-route="terms" class="nav-link mobile-nav-item block px-4 py-3 rounded-xl text-base font-semibold">Terms of Use</a>
     </div>
+  </header>
 
-    <!-- Nondiscrimination Policy Modal -->
-    <div id="nondiscrimModal" class="modal-page">
-        <div class="modal-content">
-            <button class="modal-close" onclick="closeModal('nondiscrimModal')">×</button>
-            <h2 style="font-size: 2.2rem; margin-bottom: 0.5rem;">Nondiscrimination Policy</h2>
-            <div class="policy-meta">
-                <strong>Organization:</strong> BETHEL CEMETERY ASSOCIATION (EIN: 81-0530964) | 
-                <strong>Domain:</strong> bethelcemeteryassociation.store | 
-                <strong>Effective Date:</strong> January 1, 2026
+  <main class="flex-grow">
+
+    <!-- =========================================================
+         PAGE 1: HOME
+         ========================================================= -->
+    <section id="page-home" class="page-view active" aria-labelledby="home-heading">
+
+      <div class="relative bg-stonewarm-50 meadow-grid border-b border-stonewarm-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20 lg:py-24">
+          <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <div class="lg:col-span-7 space-y-6">
+              <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-stonewarm-200 shadow-xs text-xs font-semibold text-pine-900">
+                <span class="w-2 h-2 rounded-full bg-sage-600"></span>
+                <span>Kalispell, MT • Nonprofit Association • EIN: 81-0530964</span>
+              </div>
+
+              <h1 id="home-heading" class="font-display font-bold text-4xl sm:text-5xl lg:text-[3.7rem] tracking-tight leading-[1.08] text-pine-900">
+                Stewarding <span class="text-sage-700">Sacred Grounds</span> & <span class="text-brass-600">Honoring Heritage</span> in Kalispell.
+              </h1>
+
+              <p class="text-base sm:text-lg text-ink-700 leading-relaxed max-w-2xl">
+                <strong>BETHEL CEMETERY ASSOCIATION</strong> is a Montana nonprofit organization committed to the respectful upkeep, perpetual care, historic preservation, and accurate record stewardship of Bethel Cemetery in the Flathead Valley.
+              </p>
+
+              <div class="flex flex-col sm:flex-row gap-3.5 pt-2">
+                <a href="#contact" data-route="contact" class="nav-link inline-flex items-center justify-center gap-2 bg-pine-900 hover:bg-pine-800 text-white border border-sage-500/40 font-semibold px-6 py-3.5 rounded-xl shadow-md transition-all">
+                  <span>Plots, Records & Inquiries</span>
+                  <svg class="w-4 h-4 text-brass-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+                  </svg>
+                </a>
+                <a href="#about" data-route="about" class="nav-link inline-flex items-center justify-center gap-2 bg-white hover:bg-stonewarm-100 text-pine-900 border border-stonewarm-300 font-semibold px-6 py-3.5 rounded-xl shadow-xs transition-all">
+                  <span>About Our Association</span>
+                </a>
+              </div>
+
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-6 border-t border-stonewarm-200">
+                <div class="bg-white/95 rounded-2xl p-3.5 border border-stonewarm-200">
+                  <p class="font-display font-bold text-xl sm:text-2xl text-pine-900 leading-none">Nonprofit</p>
+                  <p class="text-[11px] font-semibold text-ink-600 mt-1.5">Registered MT Association</p>
+                </div>
+                <div class="bg-white/95 rounded-2xl p-3.5 border border-stonewarm-200">
+                  <p class="font-display font-bold text-xl sm:text-2xl text-sage-700 leading-none">Grounds</p>
+                  <p class="text-[11px] font-semibold text-ink-600 mt-1.5">Seasonal Upkeep & Care</p>
+                </div>
+                <div class="bg-white/95 rounded-2xl p-3.5 border border-stonewarm-200">
+                  <p class="font-display font-bold text-xl sm:text-2xl text-brass-600 leading-none">Records</p>
+                  <p class="text-[11px] font-semibold text-ink-600 mt-1.5">Burial & Plot Archives</p>
+                </div>
+                <div class="bg-white/95 rounded-2xl p-3.5 border border-stonewarm-200">
+                  <p class="font-display font-bold text-xl sm:text-2xl text-pine-900 leading-none">MT 59901</p>
+                  <p class="text-[11px] font-semibold text-ink-600 mt-1.5">Kalispell / Flathead Valley</p>
+                </div>
+              </div>
             </div>
-            <div class="policy-content">
-                <p>BETHEL CEMETERY ASSOCIATION champions a strict policy of equal opportunity, respect, and nondiscrimination across all of our cemetery services, grounds access, volunteer selections, and administrative operations.</p>
 
-                <h3>1. Equal Access and Opportunity</h3>
-                <p>In accordance with federal guidelines and our core values, BETHEL CEMETERY ASSOCIATION does not discriminate, exclude, or treat individuals differently on the basis of race, color, religion, creed, gender, gender expression, age, national origin or ancestry, disability, marital status, sexual orientation, military or veteran status, or any other legally protected status in any of our operations or activities.</p>
+            <div class="lg:col-span-5 space-y-5">
+              <div class="rounded-3xl overflow-hidden shadow-xl border-2 border-pine-900/10 bg-gradient-to-br from-pine-950 via-pine-900 to-sage-700 aspect-[4/3] relative group">
+                <img
+                  src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80"
+                  alt="Peaceful Montana pines and mountain valley representing Kalispell and Bethel Cemetery Association"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                  onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+                />
+                <div class="hidden w-full h-full flex flex-col items-center justify-center text-white p-8 text-center">
+                  <p class="font-display font-bold text-2xl text-white">BETHEL CEMETERY ASSOCIATION</p>
+                  <p class="text-xs uppercase tracking-widest text-brass-400 mt-1">Kalispell, MT • EIN: 81-0530964</p>
+                </div>
+                <div class="absolute bottom-3 left-3 right-3 bg-pine-950/90 backdrop-blur-md text-white px-4 py-3 rounded-2xl border border-sage-500/30 flex items-center justify-between">
+                  <div>
+                    <p class="text-[10px] uppercase tracking-widest text-sage-400 font-bold">Official Registry</p>
+                    <p class="text-xs font-semibold text-stonewarm-100">bethelcemeteryassociation.store • EIN: 81-0530964</p>
+                  </div>
+                  <span class="px-2.5 py-1 rounded-full bg-brass-500 text-pine-950 text-[11px] font-bold">MT</span>
+                </div>
+              </div>
 
-                <h3>2. Scope of Policy</h3>
-                <p>This steadfast nondiscrimination commitment applies universally to the access to cemetery grounds, family services, historical archives, and the recruitment of staff and volunteers.</p>
-
-                <h3>3. Contact</h3>
-                <p>To submit feedback or inquiries regarding our nondiscrimination practices, please contact our administrative team at <a href="mailto:query@bethelcemeteryassociation.store">query@bethelcemeteryassociation.store</a>.</p>
+              <div class="bg-pine-900 text-white rounded-3xl p-6 shadow-md border border-pine-800 flex items-start gap-4">
+                <div class="w-11 h-11 rounded-2xl bg-sage-500/15 border border-sage-400/40 text-sage-400 flex items-center justify-center shrink-0">
+                  <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div class="space-y-1">
+                  <p class="text-[11px] font-bold uppercase tracking-widest text-brass-400">Flathead Valley Stewardship</p>
+                  <h2 class="font-display font-bold text-xl text-white">Kalispell, Montana</h2>
+                  <p class="text-xs text-slate-300 leading-relaxed">
+                    Mailing & association office at <strong>1595 LARKIN LN, KALISPELL MT 59901</strong>, dedicated to serving families with quiet dignity and lasting care.
+                  </p>
+                </div>
+              </div>
             </div>
+
+          </div>
         </div>
-    </div>
+      </div>
 
-    <!-- Modal JavaScript -->
-    <script>
-        function openModal(id) {
-            document.getElementById(id).style.display = 'block';
-            document.body.style.overflow = 'hidden';
+      <!-- Stewardship & Services Explorer -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+          <div class="max-w-2xl space-y-2">
+            <span class="inline-block text-xs font-bold uppercase tracking-widest text-sage-700 bg-sage-50 border border-sage-100 px-3.5 py-1 rounded-full">Stewardship & Services</span>
+            <h2 class="font-display font-bold text-3xl sm:text-5xl text-pine-900 leading-tight">Caring for Grounds, Memory & Families</h2>
+            <p class="text-ink-600 text-sm sm:text-base">Filter our core responsibilities and expand any card for contact and record-request guidance.</p>
+          </div>
+
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter Association Services">
+            <button type="button" data-filter="all" class="program-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-pine-900 text-white border-pine-900">All (4)</button>
+            <button type="button" data-filter="grounds" class="program-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-white text-pine-900 border-stonewarm-300 hover:bg-stonewarm-100">Grounds & Care</button>
+            <button type="button" data-filter="records" class="program-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-white text-pine-900 border-stonewarm-300 hover:bg-stonewarm-100">Records & Plots</button>
+            <button type="button" data-filter="heritage" class="program-filter-pill px-4 py-2 rounded-full text-xs font-bold border transition bg-white text-pine-900 border-stonewarm-300 hover:bg-stonewarm-100">Preservation</button>
+          </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8">
+          <article data-category="grounds" class="program-card bg-white rounded-3xl overflow-hidden border border-stonewarm-200 shadow-xs hover:shadow-md transition-all flex flex-col justify-between group">
+            <div>
+              <div class="h-52 bg-pine-900 relative overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1000&q=80" alt="Quiet evergreen grounds and seasonal maintenance" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.style.display='none';" />
+                <span class="absolute top-3.5 left-3.5 bg-pine-950/85 text-sage-400 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Grounds & Care</span>
+              </div>
+              <div class="p-6 sm:p-7 space-y-2.5">
+                <h3 class="font-display font-bold text-2xl text-pine-900">Seasonal Groundskeeping & Upkeep</h3>
+                <p class="text-sm text-ink-600 leading-relaxed">Routine mowing, tree care, fence maintenance, and seasonal clean-up to keep the cemetery peaceful, accessible, and well tended throughout Montana's seasons.</p>
+              </div>
+            </div>
+            <div class="px-6 sm:px-7 pb-6 pt-3 border-t border-stonewarm-200">
+              <button type="button" class="expand-program-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-pine-900 hover:text-sage-700 transition" aria-expanded="false">
+                <span>View Maintenance Details</span>
+                <svg class="program-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </button>
+              <div class="program-details hidden mt-3 pt-3 border-t border-dashed border-stonewarm-300 text-xs text-ink-600 space-y-2">
+                <p><strong class="text-pine-900">Volunteer Days:</strong> Community clean-up days are announced seasonally.</p>
+                <p><strong class="text-pine-900">Contact:</strong> <a href="mailto:query@carrabellecares.store" class="text-sage-700 underline font-semibold">query@carrabellecares.store</a></p>
+              </div>
+            </div>
+          </article>
+
+          <article data-category="records" class="program-card bg-white rounded-3xl overflow-hidden border border-stonewarm-200 shadow-xs hover:shadow-md transition-all flex flex-col justify-between group">
+            <div>
+              <div class="h-52 bg-pine-900 relative overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=1000&q=80" alt="Historical cemetery records and genealogy documentation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.style.display='none';" />
+                <span class="absolute top-3.5 left-3.5 bg-pine-950/85 text-brass-400 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Records & Plots</span>
+              </div>
+              <div class="p-6 sm:p-7 space-y-2.5">
+                <h3 class="font-display font-bold text-2xl text-pine-900">Burial Records & Plot Inquiries</h3>
+                <p class="text-sm text-ink-600 leading-relaxed">Maintaining accurate interment maps and supporting families, funeral homes, and genealogists with plot availability and historical grave inquiries.</p>
+              </div>
+            </div>
+            <div class="px-6 sm:px-7 pb-6 pt-3 border-t border-stonewarm-200">
+              <button type="button" class="expand-program-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-pine-900 hover:text-sage-700 transition" aria-expanded="false">
+                <span>View Record Request Info</span>
+                <svg class="program-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </button>
+              <div class="program-details hidden mt-3 pt-3 border-t border-dashed border-stonewarm-300 text-xs text-ink-600 space-y-2">
+                <p><strong class="text-pine-900">Include:</strong> Full name, approximate dates, or lot number when submitting a genealogy or plot inquiry.</p>
+                <p><strong class="text-pine-900">Email:</strong> <a href="mailto:query@carrabellecares.store" class="text-sage-700 underline font-semibold">query@carrabellecares.store</a></p>
+              </div>
+            </div>
+          </article>
+
+          <article data-category="heritage" class="program-card bg-white rounded-3xl overflow-hidden border border-stonewarm-200 shadow-xs hover:shadow-md transition-all flex flex-col justify-between group">
+            <div>
+              <div class="h-52 bg-pine-900 relative overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1000&q=80" alt="Flathead Valley landscape representing Montana heritage preservation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.style.display='none';" />
+                <span class="absolute top-3.5 left-3.5 bg-pine-950/85 text-sage-400 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Preservation</span>
+              </div>
+              <div class="p-6 sm:p-7 space-y-2.5">
+                <h3 class="font-display font-bold text-2xl text-pine-900">Monument & Heritage Preservation</h3>
+                <p class="text-sm text-ink-600 leading-relaxed">Safeguarding historic markers and pioneer family resting places so the memory of early Kalispell and Flathead Valley residents endures for future generations.</p>
+              </div>
+            </div>
+            <div class="px-6 sm:px-7 pb-6 pt-3 border-t border-stonewarm-200">
+              <button type="button" class="expand-program-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-pine-900 hover:text-sage-700 transition" aria-expanded="false">
+                <span>View Preservation Guidelines</span>
+                <svg class="program-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </button>
+              <div class="program-details hidden mt-3 pt-3 border-t border-dashed border-stonewarm-300 text-xs text-ink-600 space-y-2">
+                <p><strong class="text-pine-900">Nonprofit Stewardship:</strong> Operated under Federal EIN <strong>81-0530964</strong>.</p>
+                <p><strong class="text-pine-900">Marker Standards:</strong> Families should coordinate monument installation with the association prior to placement.</p>
+              </div>
+            </div>
+          </article>
+
+          <article data-category="grounds" class="program-card bg-white rounded-3xl overflow-hidden border border-stonewarm-200 shadow-xs hover:shadow-md transition-all flex flex-col justify-between group">
+            <div>
+              <div class="h-52 bg-pine-900 relative overflow-hidden">
+                <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?auto=format&fit=crop&w=1000&q=80" alt="Perpetual care endowment supporting Montana cemetery grounds" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" onerror="this.style.display='none';" />
+                <span class="absolute top-3.5 left-3.5 bg-pine-950/85 text-brass-400 text-[11px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">Memorial Giving</span>
+              </div>
+              <div class="p-6 sm:p-7 space-y-2.5">
+                <h3 class="font-display font-bold text-2xl text-pine-900">Memorial Gifts & Perpetual Care</h3>
+                <p class="text-sm text-ink-600 leading-relaxed">Community donations and memorial contributions directly support long-term groundskeeping, road repairs, irrigation, and preservation needs.</p>
+              </div>
+            </div>
+            <div class="px-6 sm:px-7 pb-6 pt-3 border-t border-stonewarm-200">
+              <button type="button" class="expand-program-btn w-full flex items-center justify-between text-xs font-bold uppercase tracking-wider text-pine-900 hover:text-sage-700 transition" aria-expanded="false">
+                <span>View Contribution Info</span>
+                <svg class="program-chevron w-4 h-4 transition-transform" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              </button>
+              <div class="program-details hidden mt-3 pt-3 border-t border-dashed border-stonewarm-300 text-xs text-ink-600 space-y-2">
+                <p><strong class="text-pine-900">Address:</strong> 1595 LARKIN LN, KALISPELL MT 59901, United States.</p>
+                <p><strong class="text-pine-900">Domain:</strong> bethelcemeteryassociation.store</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- =========================================================
+         PAGE 2: ABOUT US
+         ========================================================= -->
+    <section id="page-about" class="page-view" aria-labelledby="about-heading">
+      <div class="bg-pine-900 text-white border-b border-pine-800 py-16 sm:py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-sage-400 mb-2">Mission & Governance</p>
+          <h1 id="about-heading" class="font-display font-bold text-4xl sm:text-6xl tracking-tight mb-4">About BETHEL CEMETERY ASSOCIATION</h1>
+          <p class="text-slate-200 text-base sm:text-lg max-w-3xl leading-relaxed">
+            A Kalispell, Montana nonprofit association committed to preserving sacred resting grounds, maintaining burial records, and honoring local heritage.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+          <div class="lg:col-span-7 space-y-6 text-ink-700 leading-relaxed">
+            <h2 class="font-display font-bold text-3xl sm:text-4xl text-pine-900">Faithful Stewardship in the Flathead Valley</h2>
+            <p>
+              <strong>BETHEL CEMETERY ASSOCIATION</strong> serves families and descendants by maintaining a quiet, dignified resting place in Kalispell, Montana. Guided by a volunteer board of trustees, the association oversees grounds maintenance, monument preservation, and accurate historical records.
+            </p>
+            <p>
+              Registered under Federal EIN <strong>81-0530964</strong> with mailing address <strong>1595 LARKIN LN, KALISPELL MT 59901</strong>, every contribution and plot fee goes directly toward the long-term care of the cemetery grounds.
+            </p>
+            <div class="grid sm:grid-cols-3 gap-4 pt-2">
+              <div class="bg-white p-5 rounded-2xl border border-stonewarm-200 shadow-xs">
+                <span class="inline-block text-xs font-bold text-sage-700 uppercase tracking-wider mb-1">01</span>
+                <h3 class="font-display font-bold text-lg text-pine-900 mb-1.5">Dignified Upkeep</h3>
+                <p class="text-xs sm:text-sm text-ink-600">Respectful, year-round care of lawns, trees, pathways, and perimeter fencing.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-stonewarm-200 shadow-xs">
+                <span class="inline-block text-xs font-bold text-brass-600 uppercase tracking-wider mb-1">02</span>
+                <h3 class="font-display font-bold text-lg text-pine-900 mb-1.5">Accurate Records</h3>
+                <p class="text-xs sm:text-sm text-ink-600">Careful preservation of lot maps, interment dates, and family histories.</p>
+              </div>
+              <div class="bg-white p-5 rounded-2xl border border-stonewarm-200 shadow-xs">
+                <span class="inline-block text-xs font-bold text-pine-800 uppercase tracking-wider mb-1">03</span>
+                <h3 class="font-display font-bold text-lg text-pine-900 mb-1.5">Lasting Legacy</h3>
+                <p class="text-xs sm:text-sm text-ink-600">Community-supported stewardship safeguarding grounds for future generations.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-stonewarm-200 shadow-sm space-y-6">
+              <div class="border-b border-stonewarm-200 pb-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-sage-700">Official Registry</span>
+                <h2 class="font-display font-bold text-2xl text-pine-900 mt-1">Association Credentials</h2>
+              </div>
+              <dl class="space-y-4 text-sm">
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-ink-600">Legal Organization Name</dt>
+                  <dd class="font-bold text-pine-900 text-base mt-0.5">BETHEL CEMETERY ASSOCIATION</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-ink-600">Federal Tax ID (EIN)</dt>
+                  <dd class="font-mono font-bold text-pine-900 text-base mt-0.5">81-0530964</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-ink-600">Address</dt>
+                  <dd class="font-medium text-pine-900 mt-0.5">1595 LARKIN LN, KALISPELL MT 59901, United States</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-ink-600">Official Email</dt>
+                  <dd class="mt-0.5"><a href="mailto:query@carrabellecares.store" class="font-semibold text-sage-700 hover:underline break-all">query@carrabellecares.store</a></dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-ink-600">Official Domain</dt>
+                  <dd class="font-semibold text-pine-900 mt-0.5">bethelcemeteryassociation.store</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 3: CONTACT US
+         ========================================================= -->
+    <section id="page-contact" class="page-view" aria-labelledby="contact-heading">
+      <div class="bg-pine-900 text-white py-14 sm:py-20 border-b border-pine-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <p class="text-xs font-bold uppercase tracking-[0.2em] text-sage-400 mb-2">Association Office</p>
+          <h1 id="contact-heading" class="font-display font-bold text-4xl sm:text-6xl tracking-tight mb-4">Contact Us</h1>
+          <p class="text-slate-200 text-base sm:text-lg max-w-3xl leading-relaxed">
+            Reach out to <strong>BETHEL CEMETERY ASSOCIATION</strong> for burial records, plot inquiries, memorial contributions, or organization verification.
+          </p>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-20">
+        <div class="grid lg:grid-cols-12 gap-10 lg:gap-12">
+          <div class="lg:col-span-5">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-stonewarm-200 shadow-sm space-y-5">
+              <h2 class="font-display font-bold text-2xl text-pine-900">BETHEL CEMETERY ASSOCIATION</h2>
+              <div class="space-y-4 text-sm">
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-ink-600">Federal EIN</p>
+                  <p class="font-mono font-bold text-pine-900 text-base">81-0530964</p>
+                </div>
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-ink-600">Address</p>
+                  <p class="font-bold text-pine-900">1595 LARKIN LN, KALISPELL MT 59901, United States</p>
+                </div>
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-ink-600">Email</p>
+                  <a href="mailto:query@carrabellecares.store" class="font-semibold text-sage-700 hover:underline break-all">query@carrabellecares.store</a>
+                  <button id="copy-email-btn" type="button" class="mt-2.5 inline-flex items-center gap-1.5 text-xs font-semibold text-pine-900 bg-stonewarm-100 hover:bg-stonewarm-200 px-3 py-1.5 rounded-lg transition">
+                    <span id="copy-email-label">Copy Email Address</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <div class="bg-white rounded-3xl p-6 sm:p-8 border border-stonewarm-200 shadow-sm">
+              <h2 class="font-display font-bold text-3xl text-pine-900 mb-2">Send a Message</h2>
+              <p class="text-sm text-ink-600 mb-6">Our association responds within 1–2 business days.</p>
+              <div id="contact-feedback" class="hidden mb-6 p-4 rounded-2xl border text-sm" role="status" aria-live="polite"></div>
+              <form id="contact-form" class="space-y-5" novalidate>
+                <div class="grid sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="contact-name" class="block text-sm font-semibold text-pine-900 mb-1.5">Full Name *</label>
+                    <input type="text" id="contact-name" name="name" required placeholder="Your full name" class="w-full px-4 py-3 rounded-xl border border-stonewarm-300 bg-stonewarm-50/70 focus:outline-none focus:ring-2 focus:ring-pine-900 focus:bg-white transition" />
+                  </div>
+                  <div>
+                    <label for="contact-email" class="block text-sm font-semibold text-pine-900 mb-1.5">Email Address *</label>
+                    <input type="email" id="contact-email" name="email" required placeholder="you@example.com" class="w-full px-4 py-3 rounded-xl border border-stonewarm-300 bg-stonewarm-50/70 focus:outline-none focus:ring-2 focus:ring-pine-900 focus:bg-white transition" />
+                  </div>
+                </div>
+                <div>
+                  <label for="contact-topic" class="block text-sm font-semibold text-pine-900 mb-1.5">Topic</label>
+                  <select id="contact-topic" name="topic" class="w-full px-4 py-3 rounded-xl border border-stonewarm-300 bg-stonewarm-50/70 focus:outline-none focus:ring-2 focus:ring-pine-900 focus:bg-white transition">
+                    <option value="Burial Records & Genealogy">Burial Records & Genealogy</option>
+                    <option value="Plot Availability & Monuments">Plot Availability & Monuments</option>
+                    <option value="Groundskeeping & Memorial Gifts">Groundskeeping & Memorial Gifts</option>
+                    <option value="Nonprofit Verification (EIN: 81-0530964)">Nonprofit Verification (EIN: 81-0530964)</option>
+                  </select>
+                </div>
+                <div>
+                  <label for="contact-message" class="block text-sm font-semibold text-pine-900 mb-1.5">Message *</label>
+                  <textarea id="contact-message" name="message" rows="5" required placeholder="How may the association assist you?" class="w-full px-4 py-3 rounded-xl border border-stonewarm-300 bg-stonewarm-50/70 focus:outline-none focus:ring-2 focus:ring-pine-900 focus:bg-white transition"></textarea>
+                </div>
+                <button type="submit" class="inline-flex items-center justify-center gap-2 bg-pine-900 hover:bg-pine-800 text-white border border-sage-500/40 font-semibold px-6 py-3.5 rounded-xl shadow-sm transition">Submit Inquiry</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 4: PRIVACY POLICY
+         ========================================================= -->
+    <section id="page-privacy" class="page-view" aria-labelledby="privacy-heading">
+      <div class="bg-pine-900 text-white py-14 sm:py-16 border-b border-pine-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h1 id="privacy-heading" class="font-display font-bold text-4xl sm:text-5xl tracking-tight mb-3">Privacy Policy</h1>
+          <p class="text-slate-300 text-sm">Effective Date: December 28, 2026 • <strong>bethelcemeteryassociation.store</strong></p>
+        </div>
+      </div>
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-stonewarm-200 shadow-xs space-y-6 text-ink-700 leading-relaxed text-sm sm:text-base">
+          <p><strong>BETHEL CEMETERY ASSOCIATION</strong> (Federal EIN: <strong>81-0530964</strong>), located at <strong>1595 LARKIN LN, KALISPELL MT 59901, United States</strong>, respects the privacy of families, donors, and visitors.</p>
+          <p>We collect only personal information voluntarily submitted via our contact form or email (<a href="mailto:query@carrabellecares.store" class="text-sage-700 underline">query@carrabellecares.store</a>) to respond to plot, genealogy, or groundskeeping inquiries and to issue contribution acknowledgments. We never sell, rent, or trade personal data to third parties.</p>
+          <p>This policy is governed by the laws of the <strong>State of Montana</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 5: TERMS OF USE
+         ========================================================= -->
+    <section id="page-terms" class="page-view" aria-labelledby="terms-heading">
+      <div class="bg-pine-900 text-white py-14 sm:py-16 border-b border-pine-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h1 id="terms-heading" class="font-display font-bold text-4xl sm:text-5xl tracking-tight mb-3">Terms of Use</h1>
+          <p class="text-slate-300 text-sm">Effective Date: December 28, 2026 • <strong>bethelcemeteryassociation.store</strong></p>
+        </div>
+      </div>
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+        <div class="bg-white rounded-3xl p-6 sm:p-10 border border-stonewarm-200 shadow-xs space-y-6 text-ink-700 leading-relaxed text-sm sm:text-base">
+          <p>Welcome to <strong>bethelcemeteryassociation.store</strong>, the official website of <strong>BETHEL CEMETERY ASSOCIATION</strong> (EIN: <strong>81-0530964</strong>), a Montana nonprofit cemetery association.</p>
+          <p>All content, branding, and informational materials are provided for community and stewardship purposes. These Terms are governed by the laws of the <strong>State of Montana</strong>.</p>
+          <p>Questions may be directed to <a href="mailto:query@carrabellecares.store" class="text-sage-700 underline font-semibold">query@carrabellecares.store</a>.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-pine-950 text-stonewarm-200 border-t border-pine-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div class="flex flex-col md:flex-row justify-between gap-8 pb-8 border-b border-pine-800">
+        <div class="space-y-2 max-w-md">
+          <p class="font-display font-bold text-white text-lg">BETHEL CEMETERY ASSOCIATION</p>
+          <p class="text-xs text-slate-300">Federal EIN: <strong class="text-brass-400 font-mono">81-0530964</strong></p>
+          <p class="text-xs text-slate-300">1595 LARKIN LN, KALISPELL MT 59901, United States</p>
+          <p class="text-xs"><a href="mailto:query@carrabellecares.store" class="text-sage-400 hover:text-white underline">query@carrabellecares.store</a></p>
+        </div>
+        <div class="flex flex-wrap gap-6 text-sm items-start">
+          <a href="#home" data-route="home" class="nav-link hover:text-sage-400 transition">Home</a>
+          <a href="#about" data-route="about" class="nav-link hover:text-sage-400 transition">About Us</a>
+          <a href="#contact" data-route="contact" class="nav-link hover:text-sage-400 transition">Contact Us</a>
+          <a href="#privacy" data-route="privacy" class="nav-link hover:text-sage-400 transition">Privacy Policy</a>
+          <a href="#terms" data-route="terms" class="nav-link hover:text-sage-400 transition">Terms of Use</a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row justify-between gap-3 text-xs text-slate-400">
+        <p>© <span id="current-year">2026</span> BETHEL CEMETERY ASSOCIATION. All rights reserved.</p>
+        <p>Official Domain: <span class="text-stonewarm-100">bethelcemeteryassociation.store</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const VALID_ROUTES = ['home', 'about', 'contact', 'privacy', 'terms'];
+      const pageViews = document.querySelectorAll('.page-view');
+      const navLinks = document.querySelectorAll('.nav-link');
+      const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+
+      const yearEl = document.getElementById('current-year');
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      function navigateTo(route, updateHash = true) {
+        const target = VALID_ROUTES.includes(route) ? route : 'home';
+        pageViews.forEach(s => s.classList.toggle('active', s.id === `page-${target}`));
+
+        navLinks.forEach(link => {
+          const r = link.getAttribute('data-route');
+          if (link.closest('header nav') || link.classList.contains('mobile-nav-item')) {
+            link.classList.toggle('bg-pine-900', r === target);
+            link.classList.toggle('text-white', r === target);
+            link.classList.toggle('text-ink-700', r !== target);
+          }
+        });
+
+        if (updateHash) history.replaceState(null, '', `#${target}`);
+        if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+          mobileMenu.classList.add('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
         }
-        function closeModal(id) {
-            document.getElementById(id).style.display = 'none';
-            document.body.style.overflow = 'auto';
-        }
-    </script>
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+
+      navLinks.forEach(link => link.addEventListener('click', e => {
+        const r = link.getAttribute('data-route');
+        if (r) { e.preventDefault(); navigateTo(r, true); }
+      }));
+
+      if (mobileMenuBtn && mobileMenu) {
+        mobileMenuBtn.addEventListener('click', () => {
+          const isHidden = mobileMenu.classList.toggle('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+          iconOpen.classList.toggle('hidden', !isHidden);
+          iconClose.classList.toggle('hidden', isHidden);
+        });
+      }
+
+      window.addEventListener('hashchange', () => {
+        navigateTo(window.location.hash.replace('#', '').toLowerCase() || 'home', false);
+      });
+      navigateTo(window.location.hash.replace('#', '').toLowerCase() || 'home', false);
+
+      // Filter pills
+      const pills = document.querySelectorAll('.program-filter-pill');
+      const cards = document.querySelectorAll('.program-card');
+      pills.forEach(pill => pill.addEventListener('click', () => {
+        const f = pill.getAttribute('data-filter');
+        pills.forEach(b => {
+          const active = b === pill;
+          b.classList.toggle('bg-pine-900', active);
+          b.classList.toggle('text-white', active);
+          b.classList.toggle('border-pine-900', active);
+          b.classList.toggle('bg-white', !active);
+          b.classList.toggle('text-pine-900', !active);
+          b.classList.toggle('border-stonewarm-300', !active);
+        });
+        cards.forEach(c => c.classList.toggle('hidden', f !== 'all' && c.getAttribute('data-category') !== f));
+      }));
+
+      // Expandable details
+      document.querySelectorAll('.expand-program-btn').forEach(btn => btn.addEventListener('click', () => {
+        const panel = btn.nextElementSibling;
+        const chev = btn.querySelector('.program-chevron');
+        if (!panel) return;
+        const hidden = panel.classList.toggle('hidden');
+        btn.setAttribute('aria-expanded', String(!hidden));
+        if (chev) chev.classList.toggle('rotate-180', !hidden);
+      }));
+
+      // Copy email
+      const copyBtn = document.getElementById('copy-email-btn');
+      const copyLabel = document.getElementById('copy-email-label');
+      if (copyBtn && copyLabel) {
+        copyBtn.addEventListener('click', () => {
+          navigator.clipboard?.writeText('query@carrabellecares.store').catch(() => {});
+          copyLabel.textContent = 'Copied!';
+          setTimeout(() => { copyLabel.textContent = 'Copy Email Address'; }, 2200);
+        });
+      }
+
+      // Contact form
+      const form = document.getElementById('contact-form');
+      const feedback = document.getElementById('contact-feedback');
+      if (form && feedback) {
+        form.addEventListener('submit', e => {
+          e.preventDefault();
+          const name = document.getElementById('contact-name').value.trim();
+          const email = document.getElementById('contact-email').value.trim();
+          const message = document.getElementById('contact-message').value.trim();
+          if (!name || !email || !message) {
+            feedback.className = 'mb-6 p-4 rounded-2xl border border-red-400 bg-red-50 text-red-800 text-sm font-medium';
+            feedback.textContent = 'Please complete your name, email address, and message.';
+            feedback.classList.remove('hidden');
+            return;
+          }
+          feedback.className = 'mb-6 p-4 rounded-2xl border border-sage-500 bg-sage-50 text-pine-900 text-sm';
+          feedback.innerHTML = `<p class="font-bold">Thank you! Your inquiry has been received.</p><p>You may also email <a href="mailto:query@carrabellecares.store" class="text-sage-700 underline font-semibold">query@carrabellecares.store</a>.</p>`;
+          feedback.classList.remove('hidden');
+          form.reset();
+        });
+      }
+    })();
+  </script>
 </body>
 </html>
